@@ -31,15 +31,26 @@ It exists for two things only:
   tool must be installed and on your `PATH`. On first launch, Aibex downloads the agent runtime
   it needs after asking you.
 
-## Beta
+## Price and trial
 
-- The beta is **free**. **The full release will be paid.**
-- Each beta build works for **90 days** from the day it was built. Aibex checks GitHub for a newer
-  version when it starts and once a day, downloads it in the background, and offers a one-click
-  restart; installing a newer version extends the period. When a build expires, the app only
-  shows a notice and lets you install the newer version.
-- The only network connection Aibex itself makes is that update check against this repository's
-  Releases. Everything else — the agent's traffic — goes through the tools you brought.
+- Every feature is free for **7 days**, once per Mac, counted from the day you first start Aibex.
+  After that, Aibex asks for a license key.
+- A license key is a **one-time purchase of $19.99** (¥3,000 in Japan, tax included). Buy it from
+  **Buy** in the app; the key arrives by email.
+- One key works on **up to three Macs**. To use it on another Mac, press **Deactivate This Mac**
+  under **License** in the settings.
+- **Every 1.x update is free**; a 2.0 would be sold separately. We will not switch off the 1.x you
+  have, but if a change on Claude's side stops an old version from working, we may ask you to
+  update to a newer 1.x instead of fixing the old one.
+- If you used the beta, your 7-day trial starts on the day you update to 1.0.0.
+
+## Updates and network
+
+- Aibex checks GitHub for a newer version when it starts and once a day, downloads it in the
+  background, and offers a one-click restart.
+- Aibex itself connects to two places: GitHub, for that update check against this repository's
+  Releases, and Polar, to activate and check your license key (once you have entered a key, at
+  each launch). Everything else — the agent's traffic — goes through the tools you brought.
 - Third-party notices are inside the app: **About Aibex** in the menu bar.
 
 ---
@@ -68,12 +79,26 @@ It exists for two things only:
 - AI は持ち込みの道具で動かします。`node`・`pnpm`・`claude` のコマンドラインツールを入れて、`PATH` から
   使える状態にしておいてください。初回の起動で、必要なエージェントのランタイムを確かめてから取得します。
 
-## ベータについて
+## 価格と試用
 
-- ベータは**無料**です。**正式版は有料になる予定です。**
-- ベータの各ビルドは、ビルドの日から **90 日**使えます。Aibex は起動時と 1 日 1 回、新しい版があるかを確かめ、
-  裏でダウンロードしてから「再起動して更新」を出します。新しい版を入れると期限が延びます。期限が切れたら、
-  案内を出して新しい版を入れられるようにするだけで、ほかには何もしません。
-- Aibex 自身がつなぐ先は、この更新の確かめで GitHub にだけつなぎます（この Releases）。それ以外の通信
-  （エージェントのやり取り）は、持ち込んだ道具のものです。
+- **7 日間**は無料で、すべての機能を試せます。
+  試用は Mac ごとに 1 回で、Aibex を初めて起動した日から数えます。
+  そのあとはライセンスキーが要ります。
+- ライセンスキーは **$19.99（日本は ¥3,000 税込み）の買い切り**です。
+  アプリの［購入する］から買えて、キーはメールで届きます。
+- 1 つのキーで **Mac 3 台まで**使えます。
+  別の Mac で使うときは、設定の「ライセンス」で［この Mac の有効化を外す］を押してください。
+- **1.x の更新は無料**です。
+  2.0 を出すときは別売りにします。
+  お持ちの 1.x を、こちらから使えなくすることはしません。
+  ただし、Claude の側が変わって古い版が動かなくなったときは、その版を直さず、新しい 1.x への更新をお願いすることがあります。
+- ベータ版をお使いの方は、1.0.0 に更新した日から 7 日間の試用が始まります。
+
+## 更新と通信
+
+- Aibex は起動時と 1 日 1 回、新しい版があるかを確かめ、裏でダウンロードしてから「再起動して更新」を出します。
+- Aibex 自身がつなぐ先は 2 つです。
+  更新の確かめでは、この Releases を見に GitHub につなぎます。
+  ライセンスキーの有効化と確認では Polar につなぎます（キーを入れたあと、起動のたびに確かめます）。
+  それ以外の通信（エージェントのやり取り）は、持ち込んだ道具のものです。
 - 権利表記はアプリの中にあります（メニューバーの **About Aibex**）。
